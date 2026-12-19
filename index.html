@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#160f16" />
+  <title>Для тебя — маленькая вселенная чувств</title>
+  <link rel="stylesheet" href="style.css?v=10" />
+</head>
+<body>
+  <main class="app">
+    <header class="brand">для тебя <span class="brand-dot">·</span> с любовью</header>
+
+    <section class="screen active" id="lock-screen" aria-labelledby="lock-title">
+      <div class="lock-content">
+        <div class="eyebrow"><span></span> МАЛЕНЬКОЕ ПОСЛАНИЕ <span></span></div>
+        <div class="sparkle sparkle-one">✧</div><div class="sparkle sparkle-two">✧</div>
+        <h1 id="lock-title">Эта эмоция<br>закрыта словом<span class="pink">.</span></h1>
+        <p class="handwritten subtitle">как я называю тебя, когда никто не слышит</p>
+        <form id="unlock-form" class="unlock-form">
+          <label class="sr-only" for="password">Секретное слово</label>
+          <input id="password" type="text" placeholder="Введи секретное слово" autocomplete="off" />
+          <p id="error" class="error" role="alert"></p>
+          <button class="primary" type="submit">Открыть <span>↗</span></button>
+        </form>
+        <p class="hint">подсказка: <em>мурчит и гуляет сам по себе</em></p>
+      </div>
+      <div class="bottom-note"><span>✧</span> создано с нежностью <span>✧</span></div>
+    </section>
+
+    <section class="screen" id="envelope-screen" aria-label="Конверт с письмом">
+      <div class="envelope-wrap">
+        <div class="envelope-glow"></div>
+        <div class="envelope"><div class="envelope-flap"></div><div class="envelope-bottom"></div><div class="seal">♥</div><div class="envelope-name handwritten">Полине</div><div class="stamp">С ЛЮБОВЬЮ<br>♡</div></div>
+        <p class="handwritten opening">для тебя письмо</p>
+        <button id="open-envelope" class="primary envelope-button" type="button">Открыть письмо ♡</button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter-screen" aria-label="Письмо">
+      <div class="letter-decor letter-decor-left" aria-hidden="true"><span>✧</span><span>♡</span><span>✦</span><span>·</span><span>✧</span></div>
+      <div class="letter-decor letter-decor-right" aria-hidden="true"><span>✦</span><span>·</span><span>♡</span><span>✧</span><span>·</span></div>
+      <div class="letter-container">
+        <article class="letter">
+          <div class="letter-top handwritten">это тебе, Полина <span>♡</span></div>
+          <h2>Мои чувства к тебе бесконечны<span class="pink">.</span></h2>
+          <div class="letter-body handwritten">
+            <p>Полина.</p>
+            <p>Ты знаешь, что я тебя люблю, ведь каждый день об этом говорю, но оно звучит как у всех и это.. не совсем правильно с мой стороны, я чувствую к тебе намного больше и хочу это тебе показать. Я хочу тебе доказать, что обозначаешь для меня намного большее и поэтому готов тебе сказать слова «Я тебя люблю» на всех языках мира.</p>
+            <p class="signature">От твоего Егора</p>
+          </div>
+        </article>
+        <button id="show-galaxy" class="primary">нажми, там ответ <span>♥</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="galaxy-screen" aria-label="Вселенная любви">
+      <div class="galaxy-content">
+        <div class="galaxy-heading"><div class="eyebrow"><span></span> ЦЕЛАЯ ВСЕЛЕННАЯ <span></span></div><p class="handwritten">для тебя, с любовью</p></div>
+        <div class="universe" id="universe"><canvas id="galaxy"></canvas><canvas class="portrait" id="portrait" aria-label="Портрет Полины, составленный из слов любви"></canvas><div class="reveal-words" aria-hidden="true"><span>я тебя люблю</span><span>je t’aime</span><span>te amo</span><span>i love you</span><span>я тебя люблю</span><span>ti amo</span><span>ich liebe dich</span></div></div>
+        <div class="zoom-controls" aria-label="Масштаб галактики"><button id="zoom-out" aria-label="Уменьшить">−</button><button id="zoom-in" aria-label="Увеличить">+</button></div>
+        <div class="galaxy-message" id="galaxy-message"><p class="handwritten">вращай галактику и приближай её</p><button id="reveal" class="small-button">Нажми!</button></div>
+        <div class="portrait-message" id="portrait-message"><h2 class="handwritten">Полина</h2><p class="handwritten">я люблю тебя</p><small>нажми на портрет, и он снова станет звёздами</small></div>
+        <div class="galaxy-actions"><button id="share" class="primary">Поделиться <span>↗</span></button><button id="restart" class="secondary">Открыть заново</button><p id="share-status" aria-live="polite"></p></div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js?v=11"></script>
+</body>
+</html>
